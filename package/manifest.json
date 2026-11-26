@@ -1,0 +1,10 @@
+{
+    "name": "OtMegingjordSlotFix",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/drewkeating/Valheim-OtMegingjordSlotFix",
+    "description": "Makes OtMegingjord's upgrade bonus work with ExtraSlots' extra utility slots, whichever order you equip your utility items in.",
+    "dependencies": [
+        "denikson-BepInExPack_Valheim-5.4.2360",
+        "OtMods-OtMegingjord-1.0.0"
+    ]
+}
